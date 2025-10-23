@@ -1,0 +1,28 @@
+/* We link this file *after* the Bootstrap CSS link in the HTML 
+   so these rules take precedence. 
+*/
+
+body {
+    background-color: #f8f9fa; /* Light grey background */
+}
+
+/* Custom style for the navbar brand */
+.custom-brand {
+    font-weight: 700;
+    color: #007bff !important; /* Blue color */
+    font-size: 1.5rem;
+}
+
+/* Custom style for the sidebar element */
+.custom-sidebar {
+    border-left: 5px solid #007bff;
+}
+
+/* Example of a media query for small screens (Mobile-first approach is handled by Bootstrap) */
+@media (max-width: 576px) {
+    .custom-sidebar {
+        margin-top: 20px;
+        border-left: none;
+        border-top: 5px solid #007bff;
+    }
+}
